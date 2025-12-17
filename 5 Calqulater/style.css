@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'poppins', sans-serif;
+}
+body{
+    background: radial-gradient(rgb(250, 5, 5), #282424 );
+    /* background: #0d101000; */
+    display: flex;
+    align-content:center ;
+    justify-content: center;
+    margin: 0 auto;
+    padding: 20px 0px;
+    height: 90vh;
+}
+
+.calqulater{
+/* From https://css.glass */
+    background: rgba(23, 25, 20, 0.25);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    border: 1px solid rgba(23, 25, 20, 1);
+    
+
+    padding: 30px 0 10px;
+    width: 300px;
+    position: absolute;
+}
+input{
+    background-color: lightblue;
+    width: 90%;
+    padding: 0 10px;
+    height: 54px;
+    border: 0;
+    outline: 0;
+    font-size: 30px;
+    color: #da2042;
+    
+    border-radius: 10px;
+    margin: 0 auto;
+    display: block;
+    text-align: right;
+    box-shadow:inset 6px 5px 4px -0px #6896a1d5,
+    inset -6px -5px 4px -0px #6896a1d5;
+}
+.butn-grop{
+    margin-top:20px ;
+    display: grid;
+    gap: 18px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding:10px 10px;
+}
+
+button{
+    color: white;
+    background: darkslateblue;
+    padding: 15px;
+    border-radius: 15px;
+    border: 0;
+    box-shadow: 0px 0px 1px    ;
+    transition: all 0.10s;
+  
+    
+}
+button:active{
+    transform: scale(1.90);
+
+    background: #0adf0a;
+    box-shadow: 0 0 5px 1px #483D8B;
+}
+
+#equal{
+    background-color: #fff;
+    color: #303030;
+    font-size: 25px;
+    grid-column: -3 / -1 ;
+  
+}
+.btn-rad{
+    background-color: red;
+    color: #000000;
+}
+
+.active:active{
+    transform: scale(0.90);
+    background: #e4d7efa1;
+}

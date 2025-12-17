@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>digital clok by-tohidul-islam</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+
+    <section class="hiro">
+      
+        <div class="containar">
+                 <div class="titme">
+                     <p id="showTime">00:00:00</p>
+                 </div>
+
+        </div>
+
+    </section>
+    
+
+
+
+    <script>
+
+        setInterval(myTimer, 1000);
+        function myTimer(){
+         let d = new Date
+           document.getElementById("showTime").innerHTML = d.toLocaleTimeString();
+        }
+
+        let de = new Date();
+        let a = de.toLocaleDateString() +" "+ " এই তারিকে আমার অন্তরও ওস্তল তেকে জানাই রাসুল এর শিকীয়েদেয়া সালাম আসসালামু য়ালাইকুম";
+        window.alert(a )
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'popins' , sans-serif;
+}
+.hero{
+    background: linear-gradient(45deg, #5d0179, #010102);
+    width: 100%;
+    height: 110vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: -50px;
+    margin-bottom: 50px;
+
+}
+.hero h1{
+    color: #f0ffffc6;
+    
+    font-size: 40px;
+
+}
+h1 span{
+   
+  background: -webkit-linear-gradient(#1a4003, #06f25c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;  
+}
+
+ textarea{
+    background: #23090945;
+    width: 60%;
+    max-width: 600px;
+    min-width: 400px;
+    height: 300px;
+    resize: none;
+    outline: none;
+    border: none;
+    border-radius: 17px;
+    padding: 20px 0 0  20px ;
+    color: white;
+    font-size: medium;
+    margin: 30px;
+    
+   }
+   textarea::placeholder{
+    color: #9ac9dabd;
+   }
+
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: row;
+    width: 600px;
+
+}
+.row select{
+    width: 60%;
+    height: 50px;
+    border-radius: 35px;
+    outline: 0;
+    border: 0;
+    padding: 0 20px;
+    color: wheat;
+    background: #2e2c5a;
+    appearance: none;
+    background-image: url(../textToSpeech/images/dropdown.png);
+    background-position-x: calc(100% - 20px);
+    background-position-y: 13px;
+    background-repeat: no-repeat;
+}
+button{
+    background: #00f06c;
+    color: #fff;
+    padding:10px 30px;
+
+    align-items: center;
+    border-radius: 30px;
+    outline: 0;
+    border: 0;
+    transition: 1s;
+    display: flex;
+    flex-direction: row;
+}
+button img{
+    width: 18px;
+    margin-right: 10px;
+}
+
+button:hover{
+    background: #ff000094;
+}
+button:active{
+    border-style: outset;
+    background: linear-gradient(35deg, green, rgb(235, 9, 9));
+   
+  
+    
+}
+

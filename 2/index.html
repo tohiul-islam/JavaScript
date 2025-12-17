@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrome checker</title>
+</head>
+<style>
+    body{
+        background-image: linear-gradient( 35deg, red, green);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+
+        #plandrom{
+            border: 5px solid blue;
+            padding: 12px;
+         display: flex;
+         flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        }
+        input{ padding: 5px 12px; 
+           border-radius: 13px;
+           outline: none;
+         }
+        button{
+            height: 28px;
+            background-color: #3d4cf0;
+            width: 90%;
+            margin-top: 15px;
+            border-radius: 15px;
+            color: white;
+            font-size: 15px;
+        }
+        
+    }
+</style>
+<body>
+<div id="plandrom">
+    <h1>Palindrome checker</h1>
+    <input id="input" type="text" placeholder="type something">
+    <button onclick="check()">check</button>
+
+</div>
+
+
+<script src="index.js"></script>
+</body>
+</html>

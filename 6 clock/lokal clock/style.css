@@ -1,0 +1,89 @@
+*{
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins',sans-serif;
+}
+
+.hiro{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(45deg,#1e1357, #2d2554);
+    color: aliceblue;
+    
+}
+.containar{
+    margin: 0 auto;
+        width: 90%;
+        height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    /* position: absolute; */
+    /* background: #44bd32; */
+
+}
+.titme{
+    background: #c06f6f;
+    width: 100%;
+    height: 100px;
+    /* padding: 50px; */
+    border-radius: 20px;
+    font-size: 50px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+/* backdrop-filter: blur(40px); */
+
+}
+.containar{
+    backdrop-filter: blur(40px);
+    backdrop-filter: blur(10px);
+           width: 75%;
+           height: 200px;
+            min-width: 400px;
+            padding: 50px;
+            border-radius: 20px;
+        background-color: rgba(177, 17, 6, 0.11);
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        margin: auto;
+}
+.containar::after{
+    content: "";
+    width: 100px;
+    height: 100px;
+    background: #81d217;
+    position: absolute;
+    top: 0;
+    left: 0;
+    outline: 2px solid red;
+    outline-offset: 40px;
+    border-radius: 50%;
+    z-index: -1;
+
+}
+.containar::before {
+    content: "";
+    width: 100px;
+    height: 100px;
+    background: green;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    border-radius: 20px;
+    outline-offset: 40px;
+    z-index: -1;
+
+}
+
+/* 
+   Date Section
+*/
+

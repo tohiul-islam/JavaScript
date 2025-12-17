@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>API Test</title>
+</head>
+
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: #f0f8ff;
+        padding: 50px;
+    }
+
+    h1 {
+        color: #333;
+    }
+
+    #fact {
+        font-size: 1.5em;
+        margin: 20px 0;
+        color: #555;
+    }
+
+    #newFactBtn {
+        padding: 10px 20px;
+        font-size: 1em;
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    #newFactBtn:hover {
+        background-color: #45a049;
+    }
+</style>
+
+
+<body>
+    <h1>API Test Page</h1>
+    <h2>Random cat Fact: </h2>
+    <p id="fact">Loding...</p>
+
+    <button id="newFactBtn">Get New fact</button>
+
+
+<script>  
+    console.log("JavaScript connected!");
+
+    fetch("https://catfact.ninja/fact")
+        .then(response => response.json())
+        .then(data => {
+            console.log("API response:", data);
+            document.getElementById("fact").innerText = data.fact;
+        })
+        .catch(error => {
+            console.log("Fetch error:", error);
+        });
+
+
+        // button ar code
+
+        const factElement = document.getElementById("fact");
+            const button = document.getElementById("newFactBtn");
+
+            function getFact() {
+                fetch("https://catfact.ninja/fact")
+                    .then(response => response.json())
+                    .then(data => {
+                        factElement.innerText = data.fact;
+                    })
+                    .catch(error => {
+                        factElement.innerText = "Failed to load fact!";
+                        console.log("Fetch error:", error);
+                    });
+            }
+
+            // প্রথমবার page load এ fact দেখানো
+            getFact();
+
+            // Button click এ নতুন fact আনা
+            button.addEventListener("click", getFact);
+        
+</script>
+
+
+
+</body>
+
+</html>

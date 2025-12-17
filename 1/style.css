@@ -1,0 +1,79 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+                body{
+                    background-color: rgb(58, 59, 56);
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    height: 100vh;
+                }
+
+
+                section{
+                    background-color: rgb(69, 63, 63);
+                    text-align: center;
+                    height: 250px;
+                    width:400px ;
+                   max-width: 500px;
+                   display: flex;
+                   flex-direction: column;
+                  align-items: center;
+                  padding: 8px auto;
+
+                        background: rgba(255, 255, 255, 0.05);
+                            backdrop-filter: blur(22px);
+                            
+                           
+                            border: 1px solid rgba(255, 255, 255, 0.3);
+
+                               
+                   
+                }
+
+                #input{
+                    height: 40px;
+                    width: 100px;
+                    margin: 20px;
+                }
+
+                button{
+                    width: 60px;
+                    height: 60px;
+                    border-radius:20px 0;
+                    color: white;
+                    margin:0px 7px ;
+
+
+                }
+
+                #red{
+                    background-color: red;
+                   
+                }
+                #green{
+                    background-color: green;
+                    
+                }
+                #blue{
+                    background-color: rgb(53, 53, 236);
+                   
+                }
+                #random{
+                    background-image: conic-gradient(red, yellow, green, blue, black); 
+                    font-weight: bold;
+                }
+                .btn{
+                    border: 2px solid white;
+                    border-radius: 40%;
+                    margin-bottom: 30px;
+                }
+
+
+

@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif ;
+}
+body{
+    color:aliceblue;
+    background: #222;
+}
+.card{
+    width: 90%;
+    max-width: 470px;
+    background: linear-gradient(135deg, #00feda , #5b548a);
+    color: #fff;
+    margin: 100px auto 0;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+.serch{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.serch input{
+    border: 0;
+    outline: 0;
+    flex: 1;
+    background: #edfffc;
+
+    height: 60px;
+    border-radius: 30px;
+    padding:10px 25px ;
+    color: #555;
+    margin-right: 16px;
+    font-size: 18px;
+
+}
+
+.serch button{
+    border: 0;
+    outline: 0;
+    background: #edfffc;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+}
+.serch button img{
+    width: 16px;
+}
+
+/* 
+Weather img 
+*/
+.weather-icon{
+    width: 170px;
+    margin-top: 30px;
+}
+.weather h1{
+    font-size: 80px;
+    font-weight: 500px;
+}.weather h2{
+    font-size: 45px;
+    font-weight: 400px;
+    margin-top: -10px;
+}
+.details{
+    display:flex ;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    margin: 50px 2px  30px;
+    
+
+}
+.details .col{
+    display: flex;
+    align-items: center;
+    text-align: center;
+ 
+}
+.details .col img{
+    width: 40px;
+    margin-right: 10px;
+
+    
+}
+.humidity, 
+.wind{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+
+
+
+
+
+
+
+/* 
+Text and Tepeit class 
+*/
+
+/* 
+.car2{
+    background: linear-gradient(140deg , #00feda , #150202);
+    color: #FFF;
+    width: 90%;
+    max-width: 470px;
+    margin: 100px auto;
+    text-align: center;
+    border-radius: 10px;
+    padding: 30px 20px;
+
+}
+.car2>.search{
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+}
+.car2>.search input{
+    border: none;
+    outline: 0;
+    height: 60px;
+    border-radius: 30px;
+    padding: 0px 30px;
+    margin-right: 10px;
+    flex: 1;
+    font-size: 16px;
+    background: #edfffc;
+
+}
+.car2>.search input::placeholder{
+    color: #555;
+}
+.car2>.search button{
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    outline: 0;
+    border: 0;
+    transition: 0.50s;
+
+}
+.car2>.search button:hover{
+    opacity: 0.70;
+    transform: scale(1.1);
+}
+.car2>.search button img
+{
+    width: 16px;
+} */
